@@ -1,0 +1,39 @@
+@layer reset, base, components, utilities;
+@import 'reset.css';
+
+:root {
+    --size: 200px;
+}
+
+@layer theme {
+    button {
+        padding: 0.5rem 1rem;
+        background: #588157;
+        color: #FFF;
+    }
+}
+
+@layer base {
+    body {
+        background: #344e41;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        font-family: sans-serif;
+    }
+
+    body button {
+        background-color: transparent;
+    }
+}
+
+
+@layer theme {
+    button {
+        padding: 0.5rem 1rem;
+        background: red;
+        color: #FFF;
+    }
+}

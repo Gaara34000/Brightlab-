@@ -1,0 +1,43 @@
+:root {
+    --size: 200px;
+}
+
+body {
+    background: #344e41;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    font-family: sans-serif;
+}
+
+.placeholder {
+    border: dashed 4px #588157;
+    border-radius: 1rem;
+    color: #344e41;
+    font-size: 3rem;
+}
+
+.square {
+    display: grid;
+    place-items: center;
+    background-color: #a3b18a;
+    width: var(--size);
+    height: var(--size);
+    border-radius: inherit;
+    transition-duration: .5s;
+}
+
+.square:hover {
+    animation: hithere 1s infinite;
+}
+
+@keyframes hithere {
+  30% { transform: scale(1.2); }
+  40%, 60% { transform: rotate(-20deg) scale(1.2); }
+  50% { transform: rotate(20deg) scale(1.2); }
+  70% { transform: rotate(0deg) scale(1.2); }
+  100% { transform: scale(1); }
+}
+
